@@ -1,3 +1,2 @@
-- Nouveau menu Paramètres
-- Connexion avec Google : tes cahiers s'enregistrent tout seuls dans ton Google Drive (en test)
-- Les nouvelles versions sont trouvées bien plus sûrement
+- Connexion avec Google demandée à l'ouverture
+- Clic droit sur un cahier : ouvrir, renommer, supprimer

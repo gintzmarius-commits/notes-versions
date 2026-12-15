@@ -1,0 +1,4 @@
+- Barre de progression pendant l'installation
+- Menus Cahiers et Versions en bas
+- Mises à jour depuis le menu Versions
+- Les boutons ne disparaissent plus après avoir fermé un cahier

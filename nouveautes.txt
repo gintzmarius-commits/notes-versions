@@ -1,2 +1,3 @@
-- Connexion avec Google demandée à l'ouverture
-- Clic droit sur un cahier : ouvrir, renommer, supprimer
+- Barre de menus en haut : Fichier, Édition, Affichage, Aide
+- Paramètres dans une petite fenêtre, avec les mises à jour et toutes les versions
+- Raccourcis clavier pour créer, renommer et fermer un cahier, et changer de page

@@ -1,1 +1,2 @@
-- La nouvelle icône s'affiche tout de suite après une mise à jour
+- Copie de secours automatique de tes cahiers, dans ton OneDrive
+- Récupérer un cahier d'une ancienne copie, depuis le menu Versions

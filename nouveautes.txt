@@ -1,1 +1,1 @@
-- Nouvelle icône : un stylo qui écrit sur une note
+- La nouvelle icône s'affiche tout de suite après une mise à jour

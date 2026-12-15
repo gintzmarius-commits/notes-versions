@@ -1,4 +1,2 @@
-- Barre de progression pendant l'installation
-- Menus Cahiers et Versions en bas
-- Mises à jour depuis le menu Versions
-- Les boutons ne disparaissent plus après avoir fermé un cahier
+- Renommer un cahier : bouton ⋯ sur le cahier, ou clic droit
+- Supprimer un cahier, avec confirmation et 10 secondes pour annuler

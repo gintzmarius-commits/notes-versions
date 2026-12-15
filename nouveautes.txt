@@ -1,2 +1,1 @@
-- Renommer un cahier : bouton ⋯ sur le cahier, ou clic droit
-- Supprimer un cahier, avec confirmation et 10 secondes pour annuler
+- Nouvelle icône : un stylo qui écrit sur une note

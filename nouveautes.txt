@@ -1,2 +1,3 @@
-- Copie de secours automatique de tes cahiers, dans ton OneDrive
-- Récupérer un cahier d'une ancienne copie, depuis le menu Versions
+- Nouveau menu Paramètres
+- Connexion avec Google : tes cahiers s'enregistrent tout seuls dans ton Google Drive (en test)
+- Les nouvelles versions sont trouvées bien plus sûrement

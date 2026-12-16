@@ -1,4 +1,5 @@
-- Nouvel onglet Devoirs sur l’accueil
-- Exporter en PDF, Word, page web ou texte
-- Importer la feuille du prof (PDF ou photo) et la coller sur une page
-- Enregistrer sous : un cahier, des pages ou tous tes cahiers dans un fichier à envoyer ou à emporter
+- Un devoir est une vraie copie : la feuille se retourne, puis devient double
+- Cahiers et Devoirs se choisissent dans la barre du bas
+- Les fichiers .cahier et .page ont leur logo et s’ouvrent avec Notes
+- Une barre noire montre où se posent les pages reçues
+- Importer un PDF ne laisse plus Notes ouvert en cachette

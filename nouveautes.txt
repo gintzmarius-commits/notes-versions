@@ -1,2 +1,6 @@
-- Au lancement, Notes cherche une mise à jour et l’affiche s’il y en a une
-- La recherche marche aussi avec le partage de connexion d’un téléphone
+- Une page pleine continue toute seule sur la suivante
+- Ajouter du contexte : un document à gauche, ton devoir ou ton cahier à droite
+- Importer depuis l’accueil propose : dans un cahier, comme contexte, ou juste ouvrir
+- Écriture à la taille d’un vrai cahier à grands carreaux
+- Les feuilles des devoirs tournent comme celles des cahiers, sans marge
+- Un cahier s’ouvre et se ferme avec le bon nombre de pages

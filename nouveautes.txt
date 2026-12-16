@@ -1,5 +1,2 @@
-- Un devoir est une vraie copie : la feuille se retourne, puis devient double
-- Cahiers et Devoirs se choisissent dans la barre du bas
-- Les fichiers .cahier et .page ont leur logo et s’ouvrent avec Notes
-- Une barre noire montre où se posent les pages reçues
-- Importer un PDF ne laisse plus Notes ouvert en cachette
+- Au lancement, Notes cherche une mise à jour et l’affiche s’il y en a une
+- La recherche marche aussi avec le partage de connexion d’un téléphone

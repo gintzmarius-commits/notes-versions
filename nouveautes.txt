@@ -1,1 +1,4 @@
-- Le nom Notes ressort mieux à côté des menus
+- Nouvel onglet Devoirs sur l’accueil
+- Exporter en PDF, Word, page web ou texte
+- Importer la feuille du prof (PDF ou photo) et la coller sur une page
+- Enregistrer sous : un cahier, des pages ou tous tes cahiers dans un fichier à envoyer ou à emporter

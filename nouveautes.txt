@@ -1,6 +1,7 @@
-- Une page pleine continue toute seule sur la suivante
-- Ajouter du contexte : un document à gauche, ton devoir ou ton cahier à droite
-- Importer depuis l’accueil propose : dans un cahier, comme contexte, ou juste ouvrir
-- Écriture à la taille d’un vrai cahier à grands carreaux
-- Les feuilles des devoirs tournent comme celles des cahiers, sans marge
-- Un cahier s’ouvre et se ferme avec le bon nombre de pages
+- Une ligne d'outils sous la barre du haut, différente selon la matière
+- Gras, souligné, couleurs, surligneur, titres et citations
+- Maths : formules, symboles, courbes, tableaux de signes et de variations, figures
+- Physique-chimie et SVT : équations chimiques, unités, schémas, tableaux
+- Français et philosophie : plans, fiches, citations, compteur de mots
+- Histoire-géographie : frises, dates clés, croquis. Langues : accents et vocabulaire
+- Annuler fonctionne aussi quand le texte a changé de page

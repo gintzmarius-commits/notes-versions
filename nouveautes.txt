@@ -1,5 +1,4 @@
-- Matières de STI2D : innovation technologique, I2D, 2I2D, physique-chimie et maths
-- Matières de STMG : sciences de gestion et numérique, management, droit et économie, MSGN
-- Les formules de ces matières, rangées par thème, à mettre sur ta page en un clic
-- Modélisation 3D : solides, trous, contours à étirer ou à faire tourner, cotes, volume et masse, trois vues
-- Tableaux et plans à compléter : bilan, compte de résultat, SWOT, cahier des charges, cas pratique
+- Bouton « Rendre le devoir », en bas d'un devoir : l'exporter, ou l'envoyer sur ton ENT
+- Ton ENT s'ouvre dans Notes, avec ton devoir en PDF prêt à être joint
+- Encadrer des mots ou plusieurs lignes
+- Avec un document à gauche, les outils passent à droite, sur deux lignes s'il le faut

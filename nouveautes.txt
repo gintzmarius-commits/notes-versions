@@ -1,1 +1,4 @@
-- Encadrer : choisis la couleur du cadre, et un trait épais
+- Au doigt : boutons plus grands, glisser pour tourner la page, une page à la fois sur un petit écran
+- Clavier de Notes sur écran tactile : ses touches changent avec la matière
+- Texte à gauche, au centre ou à droite
+- ENT : Notes peut retenir tes identifiants, chiffrés sur ton PC, et te connecter tout seul

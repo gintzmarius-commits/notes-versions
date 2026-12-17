@@ -1,1 +1,4 @@
-- Android : la connexion avec Google ne dit plus à tort qu'il n'y a pas internet
+- Téléphone : tes cahiers en grand, l'un à côté de l'autre
+- Téléphone : un vrai cahier qui s'ouvre et dont les pages tournent, en lecture
+- Téléphone : touche un calcul pour voir son résultat
+- Android : envoie un cahier à quelqu'un, en PDF ou avec le lien pour installer Notes, et ouvre ceux qu'on t'envoie

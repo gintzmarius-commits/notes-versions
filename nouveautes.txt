@@ -1,4 +1,5 @@
-- Au doigt : boutons plus grands, glisser pour tourner la page, une page à la fois sur un petit écran
-- Clavier de Notes sur écran tactile : ses touches changent avec la matière
-- Texte à gauche, au centre ou à droite
-- ENT : Notes peut retenir tes identifiants, chiffrés sur ton PC, et te connecter tout seul
+- Calculatrice flottante dans les matières technologiques : fais glisser un calcul de ta page dedans
+- Là où l'on calcule, * écrit × et / écrit ÷ (Ctrl+Z rend la touche d'origine)
+- 3:4 devient la fraction 3 sur 4, comme sur une NumWorks
+- Ctrl + > met la flèche de vecteur sur les lettres sélectionnées
+- Ce que tu tapes juste après une formule reste dans le bon ordre

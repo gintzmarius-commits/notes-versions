@@ -1,4 +1,1 @@
-- Bouton « Rendre le devoir », en bas d'un devoir : l'exporter, ou l'envoyer sur ton ENT
-- Ton ENT s'ouvre dans Notes, avec ton devoir en PDF prêt à être joint
-- Encadrer des mots ou plusieurs lignes
-- Avec un document à gauche, les outils passent à droite, sur deux lignes s'il le faut
+- Encadrer : choisis la couleur du cadre, et un trait épais

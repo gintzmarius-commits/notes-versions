@@ -1,6 +1,5 @@
-- Figures : écris la longueur d'un côté, un angle, un rayon ou un diamètre, et la figure se met à la bonne taille
-- Les longueurs et les angles s'écrivent tout seuls sur la figure
-- Outil Coins et côtés : tire un coin ou un côté, et lie deux figures par un coin
-- Triangles rectangles, isocèles, équilatéraux, hauteurs et médianes en un clic
-- Physique-chimie : circuits tout prêts, nouveaux composants, forces, lentille avec son image, verrerie
-- La ligne d'outils se fond dans le décor
+- Matières de STI2D : innovation technologique, I2D, 2I2D, physique-chimie et maths
+- Matières de STMG : sciences de gestion et numérique, management, droit et économie, MSGN
+- Les formules de ces matières, rangées par thème, à mettre sur ta page en un clic
+- Modélisation 3D : solides, trous, contours à étirer ou à faire tourner, cotes, volume et masse, trois vues
+- Tableaux et plans à compléter : bilan, compte de résultat, SWOT, cahier des charges, cas pratique

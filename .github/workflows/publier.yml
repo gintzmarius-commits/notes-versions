@@ -1,9 +1,9 @@
-# Attache Installer-Notes.exe à la version indiquée dans version.txt
+# Attache Installer-Notes.exe et Notes.apk à la version indiquée dans version.txt
 name: Publier
 on:
   push:
     branches: [main]
-    paths: [Installer-Notes.exe]
+    paths: [Installer-Notes.exe, Notes.apk]
 permissions:
   contents: write
 jobs:
@@ -16,7 +16,7 @@ jobs:
       - run: |
           v="v$(tr -d '[:space:]' < version.txt)"
           if gh release view "$v" > /dev/null 2>&1; then
-            gh release upload "$v" Installer-Notes.exe --clobber
+            gh release upload "$v" Installer-Notes.exe Notes.apk --clobber
           else
-            gh release create "$v" Installer-Notes.exe --title "Notes ${v#v}" --notes-file nouveautes.txt
+            gh release create "$v" Installer-Notes.exe Notes.apk --title "Notes ${v#v}" --notes-file nouveautes.txt
           fi

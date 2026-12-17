@@ -1,5 +1,3 @@
-- Calculatrice flottante dans les matières technologiques : fais glisser un calcul de ta page dedans
-- Là où l'on calcule, * écrit × et / écrit ÷ (Ctrl+Z rend la touche d'origine)
-- 3:4 devient la fraction 3 sur 4, comme sur une NumWorks
-- Ctrl + > met la flèche de vecteur sur les lettres sélectionnées
-- Ce que tu tapes juste après une formule reste dans le bon ordre
+- Calculatrice aussi en maths, en physique-chimie et en SVT
+- Là où l'on calcule, ! ouvre une racine carrée : tape dessous, puis flèche de droite pour en sortir
+- Figures et schémas : garde le quadrillage sur la page du cahier
